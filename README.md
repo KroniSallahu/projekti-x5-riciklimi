@@ -1,9 +1,9 @@
 Sistemi i Menaxhimit të Riciklimit
 1. Përshkrimi i projektit
 
-Ky projekt paraqet një aplikacion për menaxhimin e procesit të riciklimit. Ai u mundëson përdoruesve të regjistrojnë dorëzimet e materialeve të riciklueshme dhe të shikojnë pikat e grumbullimit.
+Ky projekt paraqet një aplikacion web për menaxhimin e procesit të riciklimit. Ai u mundëson përdoruesve të shikojnë pikat e grumbullimit, të zgjedhin materialet e riciklueshme dhe të regjistrojnë dorëzimet.
 
-Qëllimi i projektit është të ndihmojë në organizimin e riciklimit dhe ndërgjegjësimin për mbrojtjen e mjedisit.
+Qëllimi i projektit është të ndihmojë në organizimin e procesit të riciklimit dhe në ndërgjegjësimin për mbrojtjen e mjedisit.
 
 2. Funksionalitetet kryesore
 Shfaqja e pikave të grumbullimit.
@@ -18,15 +18,34 @@ Ruajtja e të dhënave përmes localStorage.
 HTML – struktura e faqes.
 CSS – dizajni dhe paraqitja.
 JavaScript – funksionalitetet dhe ndërveprimi.
-SQL – krijimi i strukturës së databazës.
+SQL – krijimi i strukturës së databazës MySQL.
 4. Struktura e projektit
-index.html – faqja kryesore.
-css/style.css – dizajni i aplikacionit.
-js/app.js – funksionalitetet e aplikacionit.
-database/schema.sql – struktura e databazës.
-database/seed.sql – të dhënat fillestare.
-docs/ – dokumentacioni dhe diagrami ERD.
-LICENSE – licenca e projektit.
+text
+projekti-x5-riciklimi/
+│
+├── index.html
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── app.js
+│
+├── database/
+│   ├── schema.sql
+│   └── seed.sql
+│
+└── docs/
+    ├── 1_Bazat.md
+    ├── 2_Dizajni.md
+    ├── 3_Testimi.md
+    ├── 4_Publikimi.md
+    ├── erd.png
+    └── ERD_Riciklimi.drawio
+
 5. Ekzekutimi i projektit
 Shkarko ose klono repository-n.
 Hape projektin në Visual Studio Code.
@@ -34,23 +53,38 @@ Hap fajllin index.html.
 Ekzekuto aplikacionin përmes Live Server.
 6. Testimi
 
-Aplikacioni është testuar për regjistrimin, shfaqjen, fshirjen dhe ruajtjen e dorëzimeve, kërkimin dhe validimin e të dhënave.
+Aplikacioni është testuar për funksionet kryesore:
 
+Regjistrimi i dorëzimeve.
+Shfaqja e dorëzimeve.
+Fshirja e dorëzimeve.
+Kërkimi dhe filtrimi.
+Validimi i formularit.
+Ruajtja e të dhënave pas rifreskimit të faqes.
 7. Publikimi online
 
 Aplikacioni është publikuar përmes GitHub Pages.
 
-Linku: https://kronisallahu.github.io/projekti-x5-riciklimi/
+Aplikacioni online:
 
-Repository: https://github.com/KroniSallahu/projekti-x5-riciklimi
+https://kronisallahu.github.io/projekti-x5-riciklimi/
 
-8. Pamjet e aplikacionit
+Repository në GitHub:
 
-Pamjet e ekranit të aplikacionit mund të gjenden në repository.
+https://github.com/KroniSallahu/projekti-x5-riciklimi
 
+8. Dokumentacioni dhe diagrami ERD
+
+Dokumentacioni i projektit gjendet në folderin docs/ dhe përfshin:
+
+Bazat e zhvillimit të aplikacionit.
+Dizajnimin e aplikacionit.
+Planin dhe rezultatet e testimit.
+Planin e publikimit.
+Diagramin ERD.
 9. Përdorimi i inteligjencës artificiale (IA)
 
-IA është përdorur si ndihmë gjatë përgatitjes së dokumentacionit, organizimit të detyrave dhe sqarimit të disa koncepteve të Git dhe GitHub.
+Inteligjenca artificiale është përdorur si ndihmë gjatë përgatitjes së dokumentacionit, organizimit të detyrave dhe sqarimit të koncepteve të Git dhe GitHub.
 
 10. Autori
 
@@ -58,4 +92,4 @@ Projekti është realizuar individualisht në kuadër të projektit përfundimta
 
 11. Licenca
 
-Projekti publikohet sipas licencës së përfshirë në fajllin LICENSE.
+Projekti publikohet sipas licencës MIT, e cila gjendet në fajllin LICENSE.
