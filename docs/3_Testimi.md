@@ -146,3 +146,17 @@ KF05	Ruajtja e të dhënave	TC08
 KF06	Shfaqja e dorëzimeve	TC09, TC10
 
 Përfundim: Matrica e gjurmueshmërisë lidh kërkesat funksionale me test cases dhe ndihmon të kontrollohet nëse secila kërkesë është testuar.
+10. Smoke Test – Kontrolli pas publikimit
+
+Smoke Test u krye në aplikacionin Riciklimi përmes GitHub Pages.
+
+ID	Kontrolli	Rezultati	Statusi
+ST01	Hapja e aplikacionit	Aplikacioni u hap me sukses	Kaloi
+ST02	Regjistrimi i dorëzimit	Dorëzimi u regjistrua	Kaloi
+ST03	Shfaqja e të dhënave	Të dhënat u shfaqën saktë	Kaloi
+ST04	Fshirja e dorëzimit	Dorëzimi u fshi	Kaloi
+ST05	Kërkimi dhe filtrimi	Kërkimi funksionoi	Kaloi
+ST06	Ruajtja dhe validimi	Të dhënat mbetën pas rifreskimit dhe formulari refuzoi fushat bosh	Kaloi
+Përfundimi i Smoke Test-it
+
+Të gjashtë kontrollet e Smoke Test-it përfunduan me sukses. Aplikacioni Riciklimi u hap në GitHub Pages dhe funksionet kryesore të testuara punuan sipas rezultateve të pritshme.
