@@ -117,3 +117,32 @@ Gjatë testimit kontrollohen regjistrimi, shfaqja, fshirja dhe ruajtja e dorëzi
 Testimi ndihmon në identifikimin e gabimeve dhe përmirësimin e cilësisë së aplikacionit.
 
 Aplikacioni do të konsiderohet i gatshëm pasi të gjitha testet të ekzekutohen me sukses.
+
+8. Klasat e ekuivalencës dhe vlerat kufitare
+
+Për testimin e fushës Sasia (kg) përdoren klasat e ekuivalencës dhe vlerat kufitare.
+
+Klasat e ekuivalencës:
+
+Klasa	Vlerat	Rezultati
+E pavlefshme	Më pak ose baras me 0	Refuzohet
+E vlefshme	Më e madhe se 0	Pranohet
+E pavlefshme	Fushë bosh ose tekst	Refuzohet
+
+Vlerat kufitare:
+
+Vlera	Rezultati i pritur
+-1	Refuzohet
+0	Refuzohet
+0.01	Pranohet
+1	Pranohet
+9. Matrica e gjurmueshmërisë
+Kërkesa	Përshkrimi	Test Cases
+KF01	Regjistrimi i dorëzimit	TC01, TC02
+KF02	Zgjedhja e materialit	TC03
+KF03	Kontrollimi i sasisë	TC04, TC05, TC06
+KF04	Fshirja e dorëzimit	TC07
+KF05	Ruajtja e të dhënave	TC08
+KF06	Shfaqja e dorëzimeve	TC09, TC10
+
+Përfundim: Matrica e gjurmueshmërisë lidh kërkesat funksionale me test cases dhe ndihmon të kontrollohet nëse secila kërkesë është testuar.
