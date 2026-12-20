@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aplikacion për menaxhimin e pikave të grumbullimit dhe materialeve të riciklueshme.">
+    <title>Riciklimi | Menaxhimi i grumbullimit</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#" class="logo">♻️ Riciklimi</a>
+
+            <ul class="nav-links">
+                <li><a href="#ballina">Ballina</a></li>
+                <li><a href="#pikat">Pikat e grumbullimit</a></li>
+                <li><a href="#materialet">Materialet</a></li>
+                <li><a href="#dorezimet">Dorëzimet</a></li>
+                <li><a href="#statistikat">Statistikat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="ballina" class="hero">
+            <div class="hero-content">
+                <h1>Një hap i vogël për ty,<br>një ndryshim i madh për planetin!</h1>
+
+                <p>
+                    Menaxho pikat e grumbullimit, materialet
+                    dhe dorëzimet për një mjedis më të pastër.
+                </p>
+
+                <a href="#pikat" class="btn">Shiko pikat e grumbullimit</a>
+            </div>
+        </section>
+
+        <section id="pikat" class="section">
+            <h2>Pikat e grumbullimit</h2>
+            <p>Informacione për vendet ku mund të dorëzohen materialet e riciklueshme.</p>
+
+            <div id="lista-pikave" class="cards-container">
+                <!-- Pikat do të shfaqen përmes JavaScript -->
+            </div>
+        </section>
+
+        <section id="materialet" class="section">
+            <h2>Materialet e riciklueshme</h2>
+            <p>Materialet që mund të grumbullohen dhe riciklohen.</p>
+
+            <div id="lista-materialeve" class="cards-container">
+                <!-- Materialet do të shfaqen përmes JavaScript -->
+            </div>
+        </section>
+
+        <section id="dorezimet" class="section">
+            <h2>Dorëzimet</h2>
+            <p>Regjistro dhe menaxho dorëzimet e materialeve.</p>
+
+            <form id="forma-dorezimit">
+                <label for="emri">Emri i dorëzuesit</label>
+                <input type="text" id="emri" required>
+
+                <label for="pika">Pika e grumbullimit</label>
+                <select id="pika" required>
+                    <option value="">Zgjidh pikën</option>
+                </select>
+
+                <label for="materiali">Materiali</label>
+                <select id="materiali" required>
+                    <option value="">Zgjidh materialin</option>
+                </select>
+
+                <label for="sasia">Sasia (kg)</label>
+                <input type="number" id="sasia" min="0.1" step="0.1" required>
+
+                <button type="submit">Regjistro dorëzimin</button>
+            </form>
+
+            <div class="filters">
+    <input
+        type="text"
+        id="kerko-dorezim"
+        placeholder="Kërko sipas emrit..."
+    >
+
+    <select id="filtro-materialin">
+        <option value="">Të gjitha materialet</option>
+        <option value="Plastikë">Plastikë</option>
+        <option value="Letër">Letër</option>
+        <option value="Qelq">Qelq</option>
+        <option value="Metal">Metal</option>
+    </select>
+</div>
+
+<div id="lista-dorezimeve"></div>
+        </section>
+
+        <section id="statistikat" class="section">
+            <h2>Statistikat</h2>
+
+            <div class="cards-container">
+                <div class="stat-card">
+                    <h3 id="numri-pikave">0</h3>
+                    <p>Pika grumbullimi</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="numri-materialeve">0</h3>
+                    <p>Materiale</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3 id="totali-kg">0 kg</h3>
+                    <p>Materiale të dorëzuara</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Riciklimi | Projekti përfundimtar X-5</p>
+        <p>Së bashku për një mjedis më të pastër! ♻️</p>
+    </footer>
+
+    <script src="js/app.js"></script>
+</html>
